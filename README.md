@@ -13,69 +13,73 @@
 
 
 
+
+
+
 <p>
 
 [![AGATHOZ!](https://www.hackthebox.eu/badge/image/834128)](https://app.hackthebox.com/users/834128)
  
-<a href="https://belami.neocities.org/">
-  <img src="owo/i-heart-slot.gif" alt="Agathoz" />
-</a>
 
 ## ⚡ Skills & Tools ⚡
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Zig](https://img.shields.io/badge/Zig-%23F7A41D.svg?style=for-the-badge&logo=zig&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+<p>
+  <img src="owo/rust.svg" width="6%" alt="Rust" /> 
+  <img src="owo/gnubash.svg" width="6%" alt="Bash" /> 
+  <img src="owo/zig.svg" width="6%" alt="Zig" />
+  <img src="owo/cplusplus.svg" width="6%" alt="C++" />
+</p>
 
-###
-![Zola](https://img.shields.io/badge/Zola-%23000000.svg?style=for-the-badge&logo=zola&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white)
-![Typst](https://img.shields.io/badge/typst-239DAD.svg?style=for-the-badge&logo=typst&logoColor=white)
-###
+<p>
+  <img src="owo/mongodb.svg" width="6%" alt="MongoDB" />
+  <img src="owo/postgresql.svg" width="6%" alt="PostgreSQL" />
+  <img src="owo/zola.svg" width="6%" alt="Zola" />
+  <img src="owo/actix.svg" width="6%" alt="Actix" />
+</p>
 
-![NixOS](https://img.shields.io/badge/NIXOS-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)
-![Void Linux](https://img.shields.io/badge/Void_Linux-478061?style=for-the-badge&logo=voidlinux&logoColor=white)
-![Niri](https://img.shields.io/badge/Niri-%23D55C44.svg?style=for-the-badge&logo=niri&logoColor=white)
+<p>
+  <img src="owo/docker.svg" width="6%" alt="Docker" />
+  <img src="owo/caddy.svg" width="6%" alt="Caddy" />
+  <img src="owo/riscv.svg" width="6%" alt="RISC-V" />
+</p>
 
+<p>
+  <img src="owo/typst.svg" width="6%" alt="Typst" />
+  <img src="owo/vim.svg" width="6%" alt="Vim" />
+
+<br>
+
+##
+
+<div style="display: flex; gap: 7px; align-items: center; flex-wrap: wrap; justify-content: center;">
+ 
+
+ 
+ <a href="https://codeberg.org/agathoz" target="_blank" rel="noopener noreferrer">
+    <img src="owo/codeberg.temp.git.gif" alt="Codeberg de Agathoz" />
+  </a>
+    <a href="https://tangled.org/agathoz.tngl.sh" target="_blank" rel="noopener noreferrer">
+    <img src="owo/org.tangled.temp.git.gif" alt="Tangled de Agathoz"/>
+  </a>
+  <a href="https://gitlab.com/agathoz" target="_blank" rel="noopener noreferrer">
+    <img src="owo/gitlab.gif" alt="GitLab de Agathoz" />
+  </a>
+  <img src="owo/i-heart-slot.gif" alt="Agathoz" />
+  <a href="https://nogithub.codeberg.page">
+  <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
+
+</a>
+
+</a>
+</div>
 <br>
 
 ![Lain](https://media.tenor.com/A-Cc_uGZVQEAAAAj/lain-serial-experiments-lain.gif)
 
-
----
-
-
-<br>
-
-<div style="display: flex; gap: 7px; align-items: center; flex-wrap: wrap; justify-content: center;">
-  <a href="https://codeberg.org/agathoz" target="_blank" rel="noopener noreferrer">
-    <img src="owo/codeberg.temp.git.gif" alt="Codeberg de Agathoz" />
-  </a>
-
-  <a href="https://tangled.org/agathoz.tngl.sh" target="_blank" rel="noopener noreferrer">
-    <img src="owo/org.tangled.temp.git.gif" alt="Tangled de Agathoz"/>
-  </a>
-
-  <a href="https://gitlab.com/agathoz" target="_blank" rel="noopener noreferrer">
-    <img src="owo/gitlab.gif" alt="GitLab de Agathoz" />
-  </a>
-
-  <a href="https://npmx.dev" target="_blank" rel="noopener noreferrer">
-<img src="owo/fuckai.gif" alt="No AI" />
-  </a>
-
-  <img src="owo/csspasion.gif" />
-
-<a href="https://nogithub.codeberg.page">
-  <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
-</a>
-</div>
-<br>
-
 <br>
 </div>
+
+
+<details>
 
 ```text
  ______________________
@@ -90,4 +94,6 @@
                 ||     ||
 ```
 
-<sub>Made with :heart: and coffee  :3< </sub>
+<sub> :3<<<< </sub>
+
+</details>
