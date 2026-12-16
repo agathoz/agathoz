@@ -80,22 +80,24 @@
 <details>
   <summary>⚡ manifesto</summary>
 
-> [!WARING]
-> ```text
->  ______________________
-> 1. No system is safe
-> 2. Aim for the impossible
-> 3. Have fun in cyberspace and meatspace
->  ----------------------
->         \   ^__^
->          \  (oo)\_______
->             (__)\       )\/\
->                 ||----w |
->                 ||     ||
-> ```
+
+
+```text
+  ______________________
+ 1. No system is safe
+ 2. Aim for the impossible
+ 3. Have fun in cyberspace and meatspace
+  ----------------------
+         \   ^__^
+          \  (oo)\_______
+             (__)\       )\/\
+                 ||----w |
+                 ||     ||
+ ```
 
 </details>
 
 <br>
 
+> [!WARNING]
 > *"Don't let the corruption of others be an excuse for your own."*
