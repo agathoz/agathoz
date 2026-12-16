@@ -14,14 +14,12 @@
 </a>
 <br>
 <p>
- 
-### **Knowledge should be free and accessible to everyone. Curiosity is the essence of a true hacker.**
-
+<h3><b>Knowledge should be free and accessible to everyone. Curiosity is the essence of a true hacker.</b></h3>
 </p>
 </div>
 
-> [!TIP]
-> This GitHub account is a **mirror**
+> [!NOTE]
+> This GitHub is a **mirror**
 
 
 <div align="center">
@@ -69,8 +67,6 @@
 
 <br>
 
-![Lain](https://media.tenor.com/A-Cc_uGZVQEAAAAj/lain-serial-experiments-lain.gif)
-
 ---
 
 </div>
@@ -95,6 +91,7 @@
                  ||     ||
  ```
 
+  <img src="https://media.tenor.com/A-Cc_uGZVQEAAAAj/lain-serial-experiments-lain.gif" alt="Lain" />
 </details>
 
 <br>
