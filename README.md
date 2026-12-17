@@ -3,7 +3,7 @@
 <details>
   <summary><h1><b>⚡ <img src="owo/AGA.png" alt="AGA" /> ⚡</b></h1></summary>
 
-  <img src="https://media.tenor.com/96syOlnaSGsAAAAd/zeraora-pok%C3%A9mon-zeraora.gif" width="100%" alt="Zeraora" />
+  <img src="owo/zeraora.gif" width="100%" alt="Zeraora" />
 
 </details>
 
@@ -12,15 +12,13 @@
 <a href="https://app.hackthebox.com/users/834128">
   <img src="https://www.hackthebox.com/badge/image/834128" alt="HTB profile" />
 </a>
-<br>
-<p>
+
 <h3><b>Knowledge should be free and accessible to everyone. Curiosity is the essence of a true hacker.</b></h3>
-</p>
+
 </div>
 
 > [!NOTE]
 > This GitHub is a **mirror**
-
 
 <div align="center">
   <a href="https://codeberg.org/agathoz" target="_blank" rel="noopener noreferrer">
@@ -42,41 +40,65 @@
 
 <div align="center">
 
-<p>
-  <img src="owo/rust.svg" width="6%" alt="Rust" />
-  <img src="owo/zig.svg" width="6%" alt="Zig" />
-  <img src="owo/cplusplus.svg" width="6%" alt="C++" />
-  <img src="owo/gnubash.svg" width="6%" alt="Bash" />
-  <img src="owo/riscv.svg" width="6%" alt="RISC-V" />
-</p>
-<p>
-  <img src="owo/actix.svg" width="6%" alt="Actix" />
-  <img src="owo/postgresql.svg" width="6%" alt="PostgreSQL" />
-  <img src="owo/mongodb.svg" width="6%" alt="MongoDB" />
-  <img src="owo/docker.svg" width="6%" alt="Docker" />
-  <img src="owo/caddy.svg" width="6%" alt="Caddy" />
-</p>
-<p>
-  <img src="owo/vim.svg" width="6%" alt="Vim" />
-  <img src="owo/typst.svg" width="6%" alt="Typst" />
-  <img src="owo/zola.svg" width="6%" alt="Zola" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="90"><img src="owo/rust.svg" width="30" alt="Rust" /><br><sub><b>Rust</b></sub></td>
+    <td align="center" width="90"><img src="owo/zig.svg" width="30" alt="Zig" /><br><sub><b>Zig</b></sub></td>
+    <td align="center" width="90"><img src="owo/cplusplus.svg" width="30" alt="C++" /><br><sub><b>C++</b></sub></td>
+    <td align="center" width="90"><img src="owo/gnubash.svg" width="30" alt="Bash" /><br><sub><b>Bash</b></sub></td>
+    <td align="center" width="90"><img src="owo/riscv.svg" width="30" alt="RISC-V" /><br><sub><b>RISC-V</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><img src="owo/actix.svg" width="30" alt="Actix" /><br><sub><b>Actix</b></sub></td>
+    <td align="center" width="90"><img src="owo/postgresql.svg" width="30" alt="PostgreSQL" /><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="90"><img src="owo/mongodb.svg" width="30" alt="MongoDB" /><br><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="90"><img src="owo/docker.svg" width="30" alt="Docker" /><br><sub><b>Docker</b></sub></td>
+    <td align="center" width="90"><img src="owo/caddy.svg" width="30" alt="Caddy" /><br><sub><b>Caddy</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><img src="owo/vim.svg" width="30" alt="Vim" /><br><sub><b>Vim</b></sub></td>
+    <td align="center" width="90"><img src="owo/typst.svg" width="30" alt="Typst" /><br><sub><b>Typst</b></sub></td>
+    <td align="center" width="90"><img src="owo/zola.svg" width="30" alt="Zola" /><br><sub><b>Zola</b></sub></td>
+    <td align="center" width="90"><img src="owo/nixos.svg" width="30" alt="NixOS" /><br><sub><b>NixOS</b></sub></td>
+    <td align="center" width="90"><img src="owo/go.svg" width="30" alt="Go" /><br><sub><b>Go</b></sub></td>
+  </tr>
+</table>
 
 </div>
-
 
 <br>
 
----
+<h2>⚡ Projects</h2>
 
-</div>
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Link</th>
+      <th align="left">Description</th>
+      <th align="center">Stack</th>
+      <th align="center">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://codeberg.org/Agathoz/Nixos_Conf"><b>Nixos_Conf</b></a></td>
+      <td>Declarative NixOS configuration for pentesting & daily use.</td>
+      <td align="center"><img src="owo/nixos.svg" width="22" alt="Nix" title="Nix" /></td>
+      <td align="center"><img src="https://shields.io" alt="Active" /></td>
+    </tr>
+    <tr>
+      <td><b>Minimal HTTP Server</b></td>
+      <td>HTTP/1.1 server from raw sockets: parsing, routing & keep-alive.</td>
+      <td align="center"><img src="owo/zig.svg" width="22" alt="Zig" title="Zig" /></td>
+      <td align="center"><img src="https://shields.io" alt="Planned" /></td>
+    </tr>
+  </tbody>
+</table>
 
 <br>
 
 <details>
   <summary>⚡ manifesto</summary>
-
-
 
 ```text
   ______________________
@@ -89,9 +111,12 @@
              (__)\       )\/\
                  ||----w |
                  ||     ||
- ```
+```
 
-  <img src="https://media.tenor.com/A-Cc_uGZVQEAAAAj/lain-serial-experiments-lain.gif" alt="Lain" />
+<div align="center">
+  <img src="owo/lain.gif" alt="Lain" />
+</div>
+
 </details>
 
 <br>
