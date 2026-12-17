@@ -51,6 +51,7 @@
 
 ## ⚡ Projects
 
+<div align="center">
 <table width="100%">
   <thead>
     <tr>
@@ -76,8 +77,7 @@
     </tr>
   </tbody>
 </table>
-
-<div align="center">
+<br>
 
 <a href="https://codeberg.org/agathoz">
   <img src="owo/codeberg.temp.git.gif" alt="Codeberg: agathoz" />
@@ -93,7 +93,6 @@
   <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
 </a>
 
-<br><br>
 
 <table width="100%">
   <thead>
@@ -111,7 +110,12 @@
       <td><img src="owo/bluesky.svg" width="22" alt="Bluesky" title="Bluesky" /></td>
       <td><code>@agathoz.tngl.sh</code></td>
     </tr>
-    
+    <tr>
+  <td><img src="owo/key.svg" width="22" alt="PGP" title="PGP" /></td>
+  <td>
+     <a href="https://codeberg.org/Agathoz.gpg"> PGP </a> 
+  </td>
+</tr>
   </tbody>
 </table>
 
