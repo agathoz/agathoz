@@ -72,9 +72,7 @@
 
 ## ⚡  Find me
 
-<a href="https://app.hackthebox.com/users/834128">
-  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" />
-</a>
+
 <div align="center">
 <a href="https://codeberg.org/agathoz">
   <img src="owo/codeberg.temp.git.gif" alt="Codeberg: agathoz" />
@@ -89,11 +87,16 @@
 <a href="https://bsky.app/profile/agathoz.tngl.sh">
   <img src="owo/bluesky_grey_button.png" alt="bluesky" />
 </a>
-
-
+<br>
+<a href="https://app.hackthebox.com/users/834128">
+  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" />
+</a>
 
 </div>
 
+<a href="https://codeberg.org/Agathoz.gpg">
+  <img src="owo/.png" alt="pgp" />
+</a>
 <details>
   <summary>⚡ manifesto</summary>
 
@@ -114,11 +117,12 @@
   <img src="owo/lain.gif" alt="Lain" />
 </div>
 
-<br>
-
 <a href="https://nogithub.codeberg.page">
   <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
 </a>
+
+<br>
+
 
 </details>
 
