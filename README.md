@@ -82,33 +82,14 @@
   <img src="owo/gitlab.gif" alt="GitLab: agathoz" />
 </a>
 
-<table width="140%">
-  <thead>
-    <tr>
-      <th align="left">Platform</th>
-      <th align="left">Contact</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><img src="owo/matrix.svg" width="22" alt="Matrix" title="Matrix" /></td>
-      <td><code>@phoboz:matrix.org</code></td>
-    </tr>
-    <tr>
-      <td><img src="owo/bluesky.svg" width="22" alt="Bluesky" title="Bluesky" /></td>
-      <td><code>@agathoz.tngl.sh</code></td>
-    </tr>
-    <tr>
-  <td><img src="owo/key.svg" width="22" alt="PGP" title="PGP" /></td>
-  <td>
-     <a href="https://codeberg.org/Agathoz.gpg"> PGP </a> 
-  </td>
-</tr>
-  </tbody>
-</table>
+<a href="https://bsky.app/profile/agathoz.tngl.sh">
+  <img src="owo/bluesky_grey_button.png" alt="bluesky" />
+</a>
+
+
 
 <a href="https://app.hackthebox.com/users/834128">
-  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" />
+  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" width="88" height="31" />
 </a>
 </div>
 
