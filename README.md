@@ -7,12 +7,6 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&pause=1005&color=DEA4F7&center=true&vCenter=true&repeat=true&width=435&lines=Hacker%2C+Programmer%2C+i%27m+just+curious+%3AD;CTF+player%3A+Freedom+First+%3E%3A3c;Low-level+backend+%26+cybersecurity)
 
-<a href="https://app.hackthebox.com/users/834128">
-  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" />
-</a>
-
-<h3><b>Knowledge should be free and accessible to everyone.<br>Curiosity is the essence of a true hacker.</b></h3>
-
 </div>
 
 ## ⚡ Skills & Tools
@@ -119,6 +113,9 @@
   </tbody>
 </table>
 
+<a href="https://app.hackthebox.com/users/834128">
+  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" />
+</a>
 </div>
 
 <details>
