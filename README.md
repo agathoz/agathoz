@@ -94,9 +94,6 @@
 
 </div>
 
-<a href="https://codeberg.org/Agathoz.gpg">
-  <img src="owo/.png" alt="pgp" />
-</a>
 <details>
   <summary>⚡ manifesto</summary>
 
@@ -123,6 +120,9 @@
 
 <br>
 
+<a href="https://codeberg.org/Agathoz.gpg">
+>> PGP
+</a>
 
 </details>
 
