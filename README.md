@@ -1,48 +1,20 @@
 <div align="center">
-
 <details>
-  
   <summary><h1><b>⚡ <img src="owo/AGA.png" alt="AGA" /> ⚡</b></h1></summary>
-
   <img src="owo/zeraora.gif" width="100%" alt="Zeraora" />
-
-
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&pause=1005&color=DEA4F7&center=true&vCenter=true&repeat=true&width=435&lines=Hacker%2C+Programmer%2C+i%27m+just+curious+%3AD;CTF+player%3A+Freedom+First+%3E%3A3c;Low-level+backend+%26+cybersecurity)
 </details>
-
+  
+![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&pause=1005&color=DEA4F7&center=true&vCenter=true&repeat=true&width=435&lines=Hacker%2C+Programmer%2C+i%27m+just+curious+%3AD;CTF+player%3A+Freedom+First+%3E%3A3c;Low-level+backend+%26+cybersecurity)
 
 <a href="https://app.hackthebox.com/users/834128">
   <img src="https://www.hackthebox.com/badge/image/834128" alt="HTB profile" />
 </a>
-
 <h3><b>Knowledge should be free and accessible to everyone. Curiosity is the essence of a true hacker.</b></h3>
-
-</div>
-
-> [!NOTE]
-> This GitHub is a **mirror**
-
-<div align="center">
-  <a href="https://codeberg.org/agathoz" target="_blank" rel="noopener noreferrer">
-    <img src="owo/codeberg.temp.git.gif" alt="Codeberg de Agathoz" />
-  </a>
-  <a href="https://tangled.org/agathoz.tngl.sh" target="_blank" rel="noopener noreferrer">
-    <img src="owo/org.tangled.temp.git.gif" alt="Tangled de Agathoz" />
-  </a>
-  <a href="https://gitlab.com/agathoz" target="_blank" rel="noopener noreferrer">
-    <img src="owo/gitlab.gif" alt="GitLab de Agathoz" />
-  </a>
-  <img src="owo/i-heart-slot.gif" alt="Agathoz" />
-  <a href="https://nogithub.codeberg.page">
-    <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
-  </a>
 </div>
 
 ## ⚡ Skills & Tools
 
 <div align="center">
-
 <table>
   <tr>
     <td align="center" width="90"><img src="owo/rust.svg" width="30" alt="Rust" /><br><sub><b>Rust</b></sub></td>
@@ -66,13 +38,9 @@
     <td align="center" width="90"><img src="owo/go.svg" width="30" alt="Go" /><br><sub><b>Go</b></sub></td>
   </tr>
 </table>
-
 </div>
-
 <br>
-
 <h2>⚡ Projects</h2>
-
 <table width="100%">
   <thead>
     <tr>
@@ -98,6 +66,24 @@
   </tbody>
 </table>
 
+> [!NOTE]
+> click here **⬇⬇⬇**
+
+<div align="center">
+  <a href="https://codeberg.org/agathoz" target="_blank" rel="noopener noreferrer">
+    <img src="owo/codeberg.temp.git.gif" alt="Codeberg de Agathoz" />
+  </a>
+  <a href="https://tangled.org/agathoz.tngl.sh" target="_blank" rel="noopener noreferrer">
+    <img src="owo/org.tangled.temp.git.gif" alt="Tangled de Agathoz" />
+  </a>
+  <a href="https://gitlab.com/agathoz" target="_blank" rel="noopener noreferrer">
+    <img src="owo/gitlab.gif" alt="GitLab de Agathoz" />
+  </a>
+  <img src="owo/i-heart-slot.gif" alt="Agathoz" />
+  <a href="https://nogithub.codeberg.page">
+    <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
+  </a>
+</div>
 <br>
 
 <details>
@@ -115,13 +101,10 @@
                  ||----w |
                  ||     ||
 ```
-
 <div align="center">
   <img src="owo/lain.gif" alt="Lain" />
 </div>
-
 </details>
-
 <br>
 
 > [!WARNING]
