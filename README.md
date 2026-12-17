@@ -9,6 +9,27 @@
 
 </div>
 
+<div align="center">
+<a href="https://codeberg.org/agathoz">
+  <img src="owo/codeberg.temp.git.gif" alt="Codeberg: agathoz" />
+</a>
+<a href="https://tangled.org/agathoz.tngl.sh">
+  <img src="owo/org.tangled.temp.git.gif" alt="Tangled: agathoz" />
+</a>
+<a href="https://gitlab.com/agathoz">
+  <img src="owo/gitlab.gif" alt="GitLab: agathoz" />
+</a>
+
+<a href="https://bsky.app/profile/agathoz.tngl.sh">
+  <img src="owo/bluesky_grey_button.png" alt="bluesky" />
+</a>
+<br>
+<a href="https://app.hackthebox.com/users/834128">
+  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" />
+</a>
+
+</div>
+
 ## ⚡ Projects
 
 <div align="center">
@@ -70,29 +91,8 @@
 <br>
 </div>
 
-## ⚡  Find me
+---
 
-
-<div align="center">
-<a href="https://codeberg.org/agathoz">
-  <img src="owo/codeberg.temp.git.gif" alt="Codeberg: agathoz" />
-</a>
-<a href="https://tangled.org/agathoz.tngl.sh">
-  <img src="owo/org.tangled.temp.git.gif" alt="Tangled: agathoz" />
-</a>
-<a href="https://gitlab.com/agathoz">
-  <img src="owo/gitlab.gif" alt="GitLab: agathoz" />
-</a>
-
-<a href="https://bsky.app/profile/agathoz.tngl.sh">
-  <img src="owo/bluesky_grey_button.png" alt="bluesky" />
-</a>
-<br>
-<a href="https://app.hackthebox.com/users/834128">
-  <img src="https://www.hackthebox.com/badge/image/834128" alt="Hack The Box profile" />
-</a>
-
-</div>
 
 <details>
   <summary>⚡ manifesto</summary>
