@@ -1,12 +1,42 @@
 <div align="center">
 
 <details>
-  <summary><h1><b>⚡ <img src="owo/AGA.png" alt="AGA" /> ⚡</b></h1></summary>
+  <summary><h1><b> <img src="owo/AGA.png" alt="AGA" /> </b></h1></summary>
   <img src="owo/zeraora.gif" width="100%" alt="Zeraora" />
 </details>
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&pause=1005&color=DEA4F7&center=true&vCenter=true&repeat=true&width=435&lines=Hacker%2C+Programmer%2C+i%27m+just+curious+%3AD;CTF+player%3A+Freedom+First+%3E%3A3c;Low-level+backend+%26+cybersecurity)
 
+</div>
+
+## ⚡ Projects
+
+<div align="center">
+<table width="140%">
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Description</th>
+      <th align="center">Stack</th>
+      <th align="center">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://codeberg.org/Agathoz/Nixos_Conf"><b>Nixos_Conf</b></a></td>
+      <td>Declarative NixOS configuration for pentesting &amp; daily use.</td>
+      <td align="center"><img src="owo/nixos.svg" width="22" alt="Nix" title="Nix" /></td>
+      <td align="center"><strong>active</strong></td>
+    </tr>
+    <tr>
+    <tr>
+      <td><b>Minimal HTTP Server</b></td>
+      <td>HTTP/1.1 server from raw sockets: parsing, routing &amp; keep-alive.</td>
+      <td align="center"><img src="owo/zig.svg" width="22" alt="Zig" title="Zig" /></td>
+      <td align="center"><strong>planned</strong></td>
+    </tr>
+  </tbody>
+</table>
 </div>
 
 ## ⚡ Skills & Tools
@@ -37,38 +67,11 @@
 </td>
   </tr>
 </table>
+<br>
 </div>
 
-## ⚡ Projects
-
+## ⚡  Find me>w<
 <div align="center">
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">Description</th>
-      <th align="center">Stack</th>
-      <th align="center">Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://codeberg.org/Agathoz/Nixos_Conf"><b>Nixos_Conf</b></a></td>
-      <td>Declarative NixOS configuration for pentesting &amp; daily use.</td>
-      <td align="center"><img src="owo/nixos.svg" width="22" alt="Nix" title="Nix" /></td>
-      <td align="center"><strong>active</strong></td>
-    </tr>
-    <tr>
-    <tr>
-      <td><b>Minimal HTTP Server</b></td>
-      <td>HTTP/1.1 server from raw sockets: parsing, routing &amp; keep-alive.</td>
-      <td align="center"><img src="owo/zig.svg" width="22" alt="Zig" title="Zig" /></td>
-      <td align="center"><strong>planned</strong></td>
-    </tr>
-  </tbody>
-</table>
-<br>
-
 <a href="https://codeberg.org/agathoz">
   <img src="owo/codeberg.temp.git.gif" alt="Codeberg: agathoz" />
 </a>
@@ -78,13 +81,8 @@
 <a href="https://gitlab.com/agathoz">
   <img src="owo/gitlab.gif" alt="GitLab: agathoz" />
 </a>
-<img src="owo/i-heart-slot.gif" alt="Agathoz" />
-<a href="https://nogithub.codeberg.page">
-  <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
-</a>
 
-
-<table width="100%">
+<table width="140%">
   <thead>
     <tr>
       <th align="left">Platform</th>
@@ -139,3 +137,7 @@
 
 > [!NOTE]
 > *"Don't let the corruption of others be an excuse for your own."*
+
+<a href="https://nogithub.codeberg.page">
+  <img src="owo/nogit.png" alt="Please don't upload to GitHub" />
+</a>
