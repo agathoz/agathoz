@@ -14,27 +14,23 @@
 <div align="center">
 <table>
   <tr>
-    <th align="left" width="120">Languages</th>
     <td align="center" width="80"><img src="owo/rust.svg" width="28" alt="Rust" /><br><sub><b>Rust</b></sub></td>
     <td align="center" width="80"><img src="owo/zig.svg" width="28" alt="Zig" /><br><sub><b>Zig</b></sub></td>
     <td align="center" width="80"><img src="owo/gnubash.svg" width="28" alt="Bash" /><br><sub><b>Bash</b></sub></td>
   </tr>
   <tr>
-    <th align="left">Backend &amp; data</th>
     <td align="center"><img src="owo/actix.svg" width="28" alt="Actix" /><br><sub><b>Actix</b></sub></td>
     <td align="center"><img src="owo/postgresql.svg" width="28" alt="PostgreSQL" /><br><sub><b>PostgreSQL</b></sub></td>
     <td align="center"><img src="owo/mongodb.svg" width="28" alt="MongoDB" /><br><sub><b>MongoDB</b></sub></td>
     </td>
   </tr>
   <tr>
-    <th align="left">Infra</th>
     <td align="center"><img src="owo/nixos.svg" width="28" alt="NixOS" /><br><sub><b>NixOS</b></sub></td>
     <td align="center"><img src="owo/docker.svg" width="28" alt="Docker" /><br><sub><b>Docker</b></sub></td>
     <td align="center"><img src="owo/caddy.svg" width="28" alt="Caddy" /><br><sub><b>Caddy</b></sub></td>
     </td>
   </tr>
   <tr>
-    <th align="left">Tooling</th>
     <td align="center"><img src="owo/vim.svg" width="28" alt="Vim" /><br><sub><b>Vim</b></sub></td>
     <td align="center"><img src="owo/typst.svg" width="28" alt="Typst" /><br><sub><b>Typst</b></sub></td>
     <td align="center"><img src="owo/zola.svg" width="28" alt="Zola" /><br><sub><b>Zola</b></sub></td>
