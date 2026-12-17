@@ -1,13 +1,16 @@
 <div align="center">
 
 <details>
+  
   <summary><h1><b>⚡ <img src="owo/AGA.png" alt="AGA" /> ⚡</b></h1></summary>
 
   <img src="owo/zeraora.gif" width="100%" alt="Zeraora" />
 
-</details>
+
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Sans&weight=700&pause=1005&color=DEA4F7&center=true&vCenter=true&repeat=true&width=435&lines=Hacker%2C+Programmer%2C+i%27m+just+curious+%3AD;CTF+player%3A+Freedom+First+%3E%3A3c;Low-level+backend+%26+cybersecurity)
+</details>
+
 
 <a href="https://app.hackthebox.com/users/834128">
   <img src="https://www.hackthebox.com/badge/image/834128" alt="HTB profile" />
@@ -84,13 +87,13 @@
       <td><a href="https://codeberg.org/Agathoz/Nixos_Conf"><b>Nixos_Conf</b></a></td>
       <td>Declarative NixOS configuration for pentesting & daily use.</td>
       <td align="center"><img src="owo/nixos.svg" width="22" alt="Nix" title="Nix" /></td>
-      <td align="center"><img src="https://shields.io" alt="Active" /></td>
+      <td align="center"><strong> active </strong></td>
     </tr>
     <tr>
       <td><b>Minimal HTTP Server</b></td>
       <td>HTTP/1.1 server from raw sockets: parsing, routing & keep-alive.</td>
       <td align="center"><img src="owo/zig.svg" width="22" alt="Zig" title="Zig" /></td>
-      <td align="center"><img src="https://shields.io" alt="Planned" /></td>
+      <td align="center"> <strong> planned </strong></td>
     </tr>
   </tbody>
 </table>
