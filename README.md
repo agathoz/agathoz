@@ -51,7 +51,7 @@
     </tr>
     <tr>
     <tr>
-      <td><b>Minimal HTTP Server</b></td>
+      <td><b> mirzi Server</b></td>
       <td>HTTP/1.1 server from raw sockets: parsing, routing &amp; keep-alive.</td>
       <td align="center"><img src="owo/zig.svg" width="22" alt="Zig" title="Zig" /></td>
       <td align="center"><strong>planned</strong></td>
