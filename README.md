@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <details>
   <summary><h1><b> <img src="owo/AGA.png" alt="AGA" /> </b></h1></summary>
@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td align="center"><img src="owo/nixos.svg" width="31" alt="NixOS" /><br><sub><b>NixOS</b></sub></td>
-    <td align="center"><img src="owo/docker.svg" width="31" alt="Docker" /><br><sub><b>Docker</b></sub></td>
+    <td align="center"><img src="owo/cplusplus.svg" width="31" alt="Cpp" /><br><sub><b>C++</b></sub></td>
     <td align="center"><img src="owo/caddy.svg" width="31" alt="Caddy" /><br><sub><b>Caddy</b></sub></td>
     </td>
   </tr>
